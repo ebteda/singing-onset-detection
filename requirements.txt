@@ -1,0 +1,14 @@
+# Main libraries used by the notebooks (Kaggle, Python 3, T4 GPU).
+# The notebooks install mir_eval and the published models' packages themselves.
+torch
+torchaudio
+numpy
+pandas
+scipy
+soundfile
+librosa
+mir_eval
+pretty_midi
+huggingface_hub
+joblib
+matplotlib
